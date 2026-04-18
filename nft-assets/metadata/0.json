@@ -1,0 +1,9 @@
+{
+  "name": "Speed Gate - Porsche",
+  "description": "Own this NFT to unlock exclusive Porsche content on Speed Gate.",
+  "image": "ipfs://bafybeidvkpexnpwk4dx3gmuqxb7a5ck6c4qnkiov34dhox7up4ekfqxigm/0.png",
+  "attributes": [
+    { "trait_type": "Brand", "value": "Porsche" },
+    { "trait_type": "Access", "value": "Porsche Page" }
+  ]
+}

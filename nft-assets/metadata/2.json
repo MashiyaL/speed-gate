@@ -1,0 +1,9 @@
+{
+  "name": "Speed Gate - Lamborghini",
+  "description": "Own this NFT to unlock exclusive Lamborghini content on Speed Gate.",
+  "image": "ipfs://bafybeidvkpexnpwk4dx3gmuqxb7a5ck6c4qnkiov34dhox7up4ekfqxigm/2.png",
+  "attributes": [
+    { "trait_type": "Brand", "value": "Lamborghini" },
+    { "trait_type": "Access", "value": "Lamborghini Page" }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Speed Gate - Ferrari",
+  "description": "Own this NFT to unlock exclusive Ferrari content on Speed Gate.",
+  "image": "ipfs://bafybeidvkpexnpwk4dx3gmuqxb7a5ck6c4qnkiov34dhox7up4ekfqxigm/1.png",
+  "attributes": [
+    { "trait_type": "Brand", "value": "Ferrari" },
+    { "trait_type": "Access", "value": "Ferrari Page" }
+  ]
+}
